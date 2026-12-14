@@ -18,11 +18,13 @@ using namespace std;
 | 分類 | ファイル | 内容 | 計算量 |
 |---|---|---|---|
 | 数学 | [math/isqrt.hpp](math/isqrt.hpp) | 平方根の切り捨て（`k * k <= x` を満たす最大の `k`） | O(1) |
+| グリッド | [grid/rotate.hpp](grid/rotate.hpp) | グリッド（`vector<string>`）を時計回りに 90 度回転（H 行 W 列 → W 行 H 列） | O(HW) |
 
 ## ディレクトリ構成
 
 ```text
 competitive-programming-library/
+├── grid/           # グリッド
 ├── math/           # 数学
 ├── .clang-format   # コード整形設定
 └── README.md
