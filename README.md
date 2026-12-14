@@ -1,0 +1,43 @@
+# competitive-programming-library
+
+競技プログラミング（AtCoder）用の自作C++ライブラリ。
+
+## 使い方
+
+AtCoderには1ファイルで提出するため、必要な関数を解答コードにコピーして使用する。
+
+各ファイルは、解答コードの冒頭が次の形であることを前提としている。
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+```
+
+## ライブラリ一覧
+
+| 分類 | ファイル | 内容 | 計算量 |
+|---|---|---|---|
+| 数学 | [math/isqrt.hpp](math/isqrt.hpp) | 平方根の切り捨て（`k * k <= x` を満たす最大の `k`） | O(1) |
+
+## ディレクトリ構成
+
+```text
+competitive-programming-library/
+├── math/           # 数学
+├── .clang-format   # コード整形設定
+└── README.md
+```
+
+分類用のディレクトリは、必要になったときに追加する。
+
+## 規約
+
+- 1ファイルに1機能とする。
+- 関数の仕様・引数の範囲・計算量などの前提を、Doxygen形式のコメントで記載する。
+- `.clang-format`のスタイルに従う。
+- AtCoder Libraryのコードは含めない（AtCoderのジャッジにはAtCoder Libraryが導入されている）。
+
+## 動作環境
+
+- C++20 / C++23
+- GCC
