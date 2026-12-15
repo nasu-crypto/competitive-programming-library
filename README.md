@@ -19,6 +19,7 @@ using namespace std;
 |---|---|---|---|
 | 数学 | [math/isqrt.hpp](math/isqrt.hpp) | 平方根の切り捨て（`k * k <= x` を満たす最大の `k`） | O(1) |
 | グリッド | [grid/rotate.hpp](grid/rotate.hpp) | グリッド（`vector<string>`）を時計回りに 90 度回転（H 行 W 列 → W 行 H 列） | O(HW) |
+| グリッド | [grid/bfs.hpp](grid/bfs.hpp) | グリッド上の幅優先探索（上下左右に移動、多始点対応）。各マスへの最短距離を返す | O(HW) |
 
 ## ディレクトリ構成
 
