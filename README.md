@@ -21,6 +21,7 @@ using namespace std;
 | グリッド | [grid/rotate.hpp](grid/rotate.hpp) | グリッド（`vector<string>`）を時計回りに 90 度回転（H 行 W 列 → W 行 H 列） | O(HW) |
 | グリッド | [grid/bfs.hpp](grid/bfs.hpp) | グリッド上の幅優先探索（上下左右に移動、多始点対応）。各マスへの最短距離を返す | O(HW) |
 | 探索 | [search/bisect.hpp](search/bisect.hpp) | 整数の二分探索（条件を満たす最大値・最小値を求める） | 判定 O(log \|ok - ng\|) 回 |
+| 木 | [tree/dfs.hpp](tree/dfs.hpp) | 木の深さ優先探索（再帰なし）。始点から各頂点への距離を返す。2 回呼ぶと直径が求まる | O(N) |
 
 ## ディレクトリ構成
 
@@ -29,6 +30,7 @@ competitive-programming-library/
 ├── grid/           # グリッド
 ├── math/           # 数学
 ├── search/         # 探索
+├── tree/           # 木
 ├── .clang-format   # コード整形設定
 └── README.md
 ```
