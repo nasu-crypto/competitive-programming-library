@@ -22,6 +22,7 @@ using namespace std;
 | グリッド | [grid/rotate.hpp](grid/rotate.hpp) | グリッド（`vector<string>`）を時計回りに 90 度回転（H 行 W 列 → W 行 H 列） | O(HW) |
 | グリッド | [grid/bfs.hpp](grid/bfs.hpp) | グリッド上の幅優先探索（上下左右に移動、多始点対応）。各マスへの最短距離を返す | O(HW) |
 | グリッド | [grid/components.hpp](grid/components.hpp) | グリッドの連結成分の番号付け（再帰なしの DFS）。各マスの成分の番号と成分の数を返す | O(HW) |
+| グラフ | [graph/dijkstra.hpp](graph/dijkstra.hpp) | ダイクストラ法（辺のコストが 0 以上）。始点から各頂点への最短距離を返す | O((V + E) log V) |
 | 探索 | [search/bisect.hpp](search/bisect.hpp) | 整数の二分探索（条件を満たす最大値・最小値を求める） | 判定 O(log \|ok - ng\|) 回 |
 | 木 | [tree/dfs.hpp](tree/dfs.hpp) | 木の深さ優先探索（再帰なし）。始点から各頂点への距離を返す。2 回呼ぶと直径が求まる | O(N) |
 
@@ -29,6 +30,7 @@ using namespace std;
 
 ```text
 competitive-programming-library/
+├── graph/          # グラフ
 ├── grid/           # グリッド
 ├── math/           # 数学
 ├── search/         # 探索
